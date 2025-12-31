@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="miracle.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why You’re My Favourite Miracle</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: url("starry-night.jpg") center/cover fixed;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Star shimmer */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(1px 1px at 20% 30%, white, transparent),
+    radial-gradient(1px 1px at 60% 50%, white, transparent),
+    radial-gradient(1px 1px at 80% 70%, white, transparent);
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Message boxes */
+.box {
+  margin: 22px 0;
+  padding: 24px;
+  border-radius: 18px;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  position: relative;
+  animation: glow 3s ease-in-out infinite alternate;
+}
+
+.pink { background: rgba(255,182,193,0.2); box-shadow: 0 0 25px rgba(255,182,193,0.45); }
+.blue { background: rgba(173,216,230,0.2); box-shadow: 0 0 25px rgba(173,216,230,0.45); }
+.purple { background: rgba(216,191,216,0.2); box-shadow: 0 0 25px rgba(216,191,216,0.45); }
+.gold { background: rgba(255,215,0,0.18); box-shadow: 0 0 25px rgba(255,215,0,0.45); }
+
+.box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.25), transparent);
+  animation: shimmer 4s infinite;
+  border-radius: 18px;
+}
+
+@keyframes shimmer {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 12px rgba(255,255,255,0.2); }
+  to { box-shadow: 0 0 30px rgba(255,255,255,0.5); }
+}
+
+/* Voice notes */
+.voice-title {
+  margin-top: 55px;
+  margin-bottom: 25px;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  text-align: center;
+}
+
+.voice-box {
+  margin: 18px 0;
+  padding: 18px;
+  border-radius: 16px;
+  animation: glow 3s ease-in-out infinite alternate;
+}
+
+.voice-box audio {
+  width: 100%;
+}
+
+.spacer { height: 80px; }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Why You’re My Favourite Miracle</h1>
+
+<div class="box gold">
+Listen moon, you're the best thing that could have ever happened to me and I'm gonna love you forever and ever and ever.  
+You're pure poetry — the kind of person people write novels about.  
+For you, I would cross oceans and fight wars.  
+I had a life from the very beginning, but I started to live it after you entered it.  
+So here is a tiny effort… and lastly,  
+I love you to the moon and back 💕🎀
+</div>
+
+<div class="box pink">
+In this unending chaos, the only place I find my peace in are your arms.
+</div>
+
+<div class="box blue">
+The way my eyes instantly brighten up when I look at you, and the way butterflies hit me as soon as we meet — it’s indescribable.
+</div>
+
+<div class="box purple">
+You're that precious piece of poetry which poets hide from the whole world because it’s too sacred to share.
+</div>
+
+<div class="box pink">
+Ek book toh pakka likhungi aapke upar, cutu.
+</div>
+
+<div class="box gold">
+After nonstop wandering, you are my HOME.
+</div>
+
+<div class="box blue">
+Once we’re living together, I AM CLINGING TO YOU 24/7 — and you can’t even say no.
+</div>
+
+<div class="box purple">
+My favorite hobby is to annoy you.
+</div>
+
+<div class="voice-title">
+Here are some voice notes — listen to them when you miss me and you’ll feel like I’m there
+</div>
+
+<div class="voice-box pink">
+<audio controls src="voice1.mp3"></audio>
+</div>
+
+<div class="voice-box blue">
+<audio controls src="voice2.mp3"></audio>
+</div>
+
+<div class="voice-box purple">
+<audio controls src="voice3.mp3"></audio>
+</div>
+
+<div class="voice-box gold">
+<audio controls src="voice4.mp3"></audio>
+</div>
+
+<div class="voice-box pink">
+<audio controls src="voice5.mp3"></audio>
+</div>
+
+<div class="spacer"></div>
+
+</div>
+
+</body>
+</html>
+<div class="end-button">
+  <button onclick="location.href='scrapbook.html'">
+    Enter our Scrapbook 📖
+  </button>
+</div>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Always You ✨</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Playfair Display', serif;
+  background: black;
+}
+
+/* 🌑 Black screen */
+#blackScreen {
+  position: fixed;
+  inset: 0;
+  background: black;
+  z-index: 10;
+  transition: opacity 3s ease;
+}
+
+/* 🌌 Starry sky */
+#starBg {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 30%, #1b1f3b, #050816 70%),
+    radial-gradient(circle at 80% 70%, #2b1055, transparent 60%);
+  opacity: 0;
+  transition: opacity 3s ease;
+  z-index: 0;
+}
+
+/* ☁ Nebula clouds */
+#nebula {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 30% 40%, rgba(255,120,200,0.12), transparent 60%),
+    radial-gradient(circle at 70% 60%, rgba(120,200,255,0.12), transparent 60%),
+    radial-gradient(circle at 50% 80%, rgba(200,160,255,0.08), transparent 70%);
+  animation: floatNebula 20s ease-in-out infinite alternate;
+  z-index: 0;
+}
+
+@keyframes floatNebula {
+  from { transform: scale(1) translateY(0); }
+  to { transform: scale(1.05) translateY(-20px); }
+}
+
+/* ✨ Final text */
+#finalText {
+  position: absolute;
+  top: 45%;
+  width: 100%;
+  text-align: center;
+  font-size: 36px;
+  color: #fff7d6;
+  opacity: 0;
+  z-index: 5;
+  text-shadow:
+    0 0 12px #fff3b0,
+    0 0 40px #ffd166;
+  transition: opacity 4s ease;
+}
+
+/* 🎆 Fireworks canvas */
+canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+}
+
+/* 🏠 Home button */
+#homeBtn {
+  position: absolute;
+  bottom: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 14px 40px;
+  font-size: 18px;
+  border-radius: 40px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ffd6ff, #cdb4ff);
+  color: #2b193f;
+  box-shadow: 0 0 25px rgba(205,180,255,0.9);
+  opacity: 0;
+  transition: opacity 2s ease, transform 0.3s ease;
+  z-index: 6;
+}
+
+#homeBtn:hover {
+  transform: translateX(-50%) scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<div id="blackScreen"></div>
+<div id="starBg"></div>
+<div id="nebula"></div>
+
+<div id="finalText">no matter the year, it’s always you</div>
+<canvas id="fireworks"></canvas>
+
+<audio id="song">
+  <source src="world-ending.mp3" type="audio/mpeg">
+</audio>
+
+<button id="homeBtn" onclick="window.location.href='index.html'">
+  home 🌙
+</button>
+
+<script>
+const blackScreen = document.getElementById("blackScreen");
+const starBg = document.getElementById("starBg");
+const text = document.getElementById("finalText");
+const homeBtn = document.getElementById("homeBtn");
+const song = document.getElementById("song");
+
+const canvas = document.getElementById("fireworks");
+const ctx = canvas.getContext("2d");
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let particles = [];
+let beatInterval;
+
+function random(min, max) {
+  return Math.random() * (max - min) + min;
+}
+
+function burstFirework() {
+  const x = random(150, canvas.width - 150);
+  const y = random(80, canvas.height / 2);
+  const color = `hsl(${random(0,360)},100%,60%)`;
+
+  for (let i = 0; i < 120; i++) {
+    particles.push({
+      x, y,
+      angle: random(0, Math.PI * 2),
+      speed: random(2, 7),
+      alpha: 1,
+      color
+    });
+  }
+}
+
+function animate() {
+  ctx.fillStyle = "rgba(0,0,0,0.2)";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  particles.forEach((p, i) => {
+    p.x += Math.cos(p.angle) * p.speed;
+    p.y += Math.sin(p.angle) * p.speed;
+    p.alpha -= 0.015;
+
+    ctx.fillStyle = p.color;
+    ctx.globalAlpha = p.alpha;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, 2, 0, Math.PI * 2);
+    ctx.fill();
+
+    if (p.alpha <= 0) particles.splice(i, 1);
+  });
+
+  ctx.globalAlpha = 1;
+  requestAnimationFrame(animate);
+}
+
+/* mobile autoplay unlock */
+document.addEventListener("click", () => {
+  if (song.paused) song.play();
+});
+
+/* TIMELINE */
+
+// 0–5s black
+setTimeout(() => {
+  blackScreen.style.opacity = 0;
+  starBg.style.opacity = 1;
+  text.style.opacity = 1;
+
+  setTimeout(() => {
+    blackScreen.style.display = "none";
+  }, 3000);
+}, 5000);
+
+// 9s fireworks + song
+setTimeout(() => {
+  song.volume = 1;
+  song.play();
+  animate();
+  beatInterval = setInterval(burstFirework, 650);
+}, 9000);
+
+// fade out song
+setTimeout(() => {
+  const fade = setInterval(() => {
+    if (song.volume > 0.05) {
+      song.volume -= 0.05;
+    } else {
+      song.pause();
+      clearInterval(fade);
+      clearInterval(beatInterval);
+    }
+  }, 300);
+}, 35000);
+
+// show home
+setTimeout(() => {
+  homeBtn.style.opacity = 1;
+}, 39000);
+</script>
+
+</body>
+</html>

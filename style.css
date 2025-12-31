@@ -1,0 +1,354 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  color: white;
+  font-family: 'Playfair Display', serif;
+}
+
+/* LOADING PAGE */
+.loading-body {
+  background: radial-gradient(circle, #0b132b, #000);
+}
+
+.loading-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.loading-main {
+  font-size: 22px;
+}
+
+.loading-sub {
+  margin-top: 8px;
+  opacity: 0.7;
+}
+
+/* MAIN PAGE */
+.main-body {
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.65)),
+    url("starry-night.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* STARS BACKGROUND */
+.stars {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(white 1px, transparent 1px);
+  background-size: 40px 40px;
+  opacity: 0.25;
+}
+
+/* CENTER TEXT */
+.center-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.center-box h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.soft-line {
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+/* SECRET STARS */
+.star {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 0 10px white;
+  animation: float 6s infinite ease-in-out, twinkle 2s infinite;
+}
+
+/* POSITIONS */
+.star:nth-child(1){top:20%;left:15%}
+.star:nth-child(2){top:35%;left:75%}
+.star:nth-child(3){top:55%;left:30%}
+.star:nth-child(4){top:70%;left:60%}
+.star:nth-child(5){top:25%;left:50%}
+.star:nth-child(6){top:10%;left:80%}
+.star:nth-child(7){top:85%;left:20%}
+
+@keyframes float {
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes twinkle {
+  0%,100%{opacity:.4}
+  50%{opacity:1}
+}
+
+/* POPUP */
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.popup-box {
+  background: rgba(10,10,30,0.95);
+  padding: 22px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 280px;
+}
+/* BIRTHMOON BEHIND TEXT */
+.birthmoon-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.birthmoon-wrapper h1 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  font-size: 38px;
+  text-align: center;
+}
+
+.birthmoon {
+  width: 200px;
+  height: 200px;
+  opacity: 0.4;
+  display: block;
+  margin: 0 auto;
+  z-index: 1;
+}
+
+/* BUTTONS */
+.button-group {
+  margin-top: 15px;
+}
+
+.button-group button {
+  padding: 8px 18px;
+  margin: 0 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.yes-btn {
+  background-color: #a0ffef;
+  color: #000;
+}
+
+.no-btn {
+  background-color: #ff6b6b;
+  color: #fff;
+}
+
+/* KITTIES POPUP */
+.kitty-img {
+  width: 80px;
+  display: block;
+  margin: 0 auto 10px auto;
+}
+/* =========================
+   SCRAPBOOK BASE
+========================= */
+
+.scrapbook-body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #f3e9dc;
+}
+
+#book-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.book {
+  width: 90vw;
+  height: 85vh;
+  max-width: 420px;
+  max-height: 600px;
+  perspective: 2000px;
+} 
+
+/* =========================
+   PAGE STYLES
+========================= */
+.page {
+  width: 100%;
+  height: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+  background: url("textures/paper.jpg"); /* optional */
+  background-size: cover;
+}
+
+/* Paper texture */
+.paper {
+  background: #fdf8f2 url("paper-texture.png");
+  background-size: cover;
+  background-position: center;
+}
+
+/* =========================
+   PHOTO PAGES
+========================= */
+
+.photo-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main photo / video */
+.main-photo {
+  width: 90%;
+  height: 100%;
+  max-height: 100%;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+/* Two-photo grid */
+.grid-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  width: 90%;
+  height: 100%;
+}
+
+.grid-two img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; 
+  border-radius: 6px;
+}
+
+/* =========================
+   TEXT PAGES
+========================= */
+
+.text-page {
+  font-family: 'Homemade Apple', cursive;
+  font-size: 16px;
+  line-height: 1.8;
+  padding: 30px;
+  color: #2b2b2b;
+}
+
+/* Make text feel handwritten */
+.text-page p {
+  margin: 0;
+}
+
+/* =========================
+   STICKERS
+========================= */
+
+.sticker {
+  position: absolute;
+  width: 60px;
+  pointer-events: none;
+}
+
+/* Sticker positions */
+.top-left {
+  top: 6px;
+  left: 6px;
+}
+
+.top-right {
+  top: 6px;
+  right: 6px;
+}
+
+.bottom-left {
+  bottom: 6px;
+  left: 6px;
+}
+
+.bottom-right {
+  bottom: 6px;
+  right: 6px;
+}
+
+/* Slight randomness feel */
+.sticker {
+  transform: rotate(-5deg);
+}
+
+/* =========================
+   FINAL PAGE
+========================= */
+
+.final-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Music library button */
+.music-btn {
+  font-family: 'Homemade Apple', cursive;
+  font-size: 18px;
+  padding: 14px 26px;
+  border-radius: 22px;
+  border: none;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.music-btn:hover {
+  background: #222;
+  transform: scale(1.05);
+}
+
+/* =========================
+   MOBILE FIXES
+========================= */
+
+@media (max-width: 420px) {
+  .text-page {
+    font-size: 15px;
+    padding: 24px;
+  }
+
+  .sticker {
+    width: 50px;
+  }
+}

@@ -1,0 +1,14 @@
+.end-button {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.end-button button {
+  padding: 12px 20px;
+  font-family: 'Homemade Apple', cursive;
+  font-size: 18px;
+  border-radius: 20px;
+  border: none;
+  background: #ffd6e8;
+  cursor: pointer;
+}

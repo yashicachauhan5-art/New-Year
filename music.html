@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Library</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Pacifico', cursive;
+      background: url('starry-night.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+
+    /* Floating stars animation */
+    .star {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: white;
+      border-radius: 50%;
+      animation: twinkle 3s infinite;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.8; }
+      50% { opacity: 0.2; }
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 20px;
+      overflow-y: auto;
+      height: 100vh;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 1.8em;
+      margin-bottom: 30px;
+      color: #ffd1dc;
+      text-shadow: 1px 1px 4px #000;
+    }
+
+    .song {
+      margin-bottom: 25px;
+    }
+
+    .song h3 {
+      margin: 0 0 8px 0;
+      font-size: 1.2em;
+      color: #fffae3;
+    }
+
+    .song a {
+      display: inline-block;
+      margin-bottom: 8px;
+      text-decoration: none;
+      color: #add8e6;
+      font-weight: bold;
+    }
+
+    /* Sparkling lyric boxes */
+    .lyric-box {
+      background: rgba(255, 182, 193, 0.8);
+      padding: 12px;
+      border-radius: 10px;
+      font-size: 0.95em;
+      color: #000;
+      line-height: 1.4em;
+      position: relative;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 5px rgba(255,255,255,0.2);
+    }
+
+    .lyric-box:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px rgba(255,255,255,0.8);
+    }
+
+    .lyric-box::after {
+      content: '✨';
+      position: absolute;
+      top: -8px;
+      right: 10px;
+      font-size: 1em;
+      opacity: 0;
+      animation: twinkleStar 1.5s infinite;
+    }
+
+    .lyric-box:hover::after {
+      opacity: 1;
+    }
+
+    @keyframes twinkleStar {
+      0%, 100% { opacity: 0; transform: scale(0.5) rotate(0deg); }
+      50% { opacity: 1; transform: scale(1.2) rotate(20deg); }
+    }
+
+    .next-button {
+      display: block;
+      width: fit-content;
+      margin: 40px auto 20px auto;
+      padding: 12px 25px;
+      background: #ff69b4;
+      color: white;
+      text-decoration: none;
+      font-size: 1em;
+      border-radius: 10px;
+      box-shadow: 1px 1px 8px #000;
+      text-align: center;
+    }
+
+    .next-button:hover {
+      background: #ff85c1;
+    }
+    .next-btn-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 60px 0 40px;
+}
+
+.next-btn {
+  padding: 15px 34px;
+  font-size: 20px;
+  font-family: 'Homemade Apple', cursive;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+
+  color: #3a1f2d;
+  background: linear-gradient(135deg, #ffd6e8, #fff1c1);
+
+  box-shadow:
+    0 0 25px rgba(255, 214, 232, 0.9),
+    0 0 45px rgba(255, 241, 193, 0.6);
+
+  animation: floatGlow 3s ease-in-out infinite;
+  transition: transform 0.3s ease;
+}
+
+.next-btn:hover {
+  transform: scale(1.08);
+}
+
+@keyframes floatGlow {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>26 Songs Which Remind Me of You for 2026</h1>
+
+    <!-- SONGS 1-26 -->
+    <div class="song">
+      <h3>01. Lae Dooba — Sunidhi Chauhan</h3>
+      <a href="https://open.spotify.com/track/5rpxVbgMMeCOLhhop1DVKj?si=lYkGCIfPRwSBVk_XfSMzMg" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">dekhne me tujhe sara din jaaye nikal aur fhir aahista se jab chhuke tu nikle teri aanch me dil mera dheeme dheeme pighle</div>
+    </div>
+
+    <div class="song">
+      <h3>02. Akhar — Amrinder Gill</h3>
+      <a href="https://open.spotify.com/track/2GP9Tvwbk0GPWQ80dcGbdk?si=FYVKNLA2RiaaGf-yXXngJg" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Ni mai tere naalo sohna koi vi vekhya na</div>
+    </div>
+
+    <div class="song">
+      <h3>03. Jinne Saah — Jyotica Tangri</h3>
+      <a href="https://open.spotify.com/track/72cKEtmrw3lMiCMPhJ3Nhn?si=0HjuKNmERgWJqmWXQaIxtQ" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Tere naal jeena sajna, mar taan jaau kalli ve</div>
+    </div>
+
+    <div class="song">
+      <h3>04. Udaarian — Satinder Sartaj</h3>
+      <a href="https://open.spotify.com/track/3K3mo4LoxPKk18oqIC3hQC?si=bV0cWiB1RS6mRXXTJjMIDA" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Ho kise aisiyaan nigaahaan mainu takkeya chaunde hoye vi na dil ruk sakeya</div>
+    </div>
+
+    <div class="song">
+      <h3>05. Dekha Tenu — Mohammad Faiz</h3>
+      <a href="https://open.spotify.com/track/34Fh4HXZmnuBdtgejWUZg2?si=5BThelAFQvePH8oB2MPgWA" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Mai dil tere kadmaa'n ch rakkha dholna, mai tere agge akkhiyan na chakka dholna</div>
+    </div>
+
+    <div class="song">
+      <h3>06. Haan Ke Haan — Monali Thakur</h3>
+      <a href="https://open.spotify.com/track/1WxzZoWBTmB68AtyA6ejBB?si=HV0v3waZQteNWIYNX6WwEg" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Chal tere mere is kisse ke paase to fheke tu jeeta toh teri mai jeeti toh jaungi leke</div>
+    </div>
+
+    <div class="song">
+      <h3>07. Mera Yaar — Javed Bashir</h3>
+      <a href="https://open.spotify.com/track/2NECp5Tvb5Lm6TbJf0Y8xI?si=u6DCriPuQFKAfqlI4ccJVg" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Mera yaar hai rab warga, dildaar hai rab warga ishq karu ya karu ibaadat ikko hee gall hai</div>
+    </div>
+
+    <div class="song">
+      <h3>08. Raanjhanaa — AR Rahman</h3>
+      <a href="https://open.spotify.com/track/5OMUXgfXsSukZ0zxelpC3b?si=7A6bdLkQTDuKo_upslTaAw" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Raanjhanaa hua mai tera, kaun tere bin mera raunake sari ye tumhi se</div>
+    </div>
+
+    <div class="song">
+      <h3>09. Moh Moh Ke Dhaage — Monali Thakur</h3>
+      <a href="https://open.spotify.com/track/7uubRr0u9Zxc1Y84hEn7Xf?si=bo1EnGl5R1usEj4C3xmbFw" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Tu hoga zara pagal tune mujhko hai chunaa</div>
+    </div>
+
+    <div class="song">
+      <h3>10. Main Rang Sharbaton Ka — Atif Aslam</h3>
+      <a href="https://open.spotify.com/track/1yYM7dY6wSJFp5qmxPRLu1?si=Gpt4TkpaQAuUC68zC-AANA" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Mai na jahan chaahu na aasmaan chahu aaja hisse me tu mere</div>
+    </div>
+
+    <div class="song">
+      <h3>11. Ranjheya Ve — Zain Zohaib</h3>
+      <a href="https://open.spotify.com/track/4uxuqSSwxaN1HDKWm3Qx7P?si=3e6TvTnxSd-CF2DUgXyy2A" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Damm naal damm bharaangi ranjheya ve, jive kavenga karaangi ranjheya Ve</div>
+    </div>
+
+    <div class="song">
+      <h3>12. Pyar Diwana Hota Hai — Kishore Kumar</h3>
+      <a href="https://open.spotify.com/track/0Yu6DMaU2w0777Ek5XQNyI?si=sx3pJ5lJSDWEk0kopkTrYw" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Aa hee jata hai jispe dil aana hota hai</div>
+    </div>
+
+    <div class="song">
+      <h3>13. Hona Tha Pyaar — Atif Aslam</h3>
+      <a href="https://open.spotify.com/track/0KSOLEBixnBYIKNHF1VbzF?si=EpsTelbjTMCcNzsOb8sjuA" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Hona tha pyaar, hua mere yaar</div>
+    </div>
+
+    <div class="song">
+      <h3>14. Tum Tak — AR Rahman</h3>
+      <a href="https://open.spotify.com/track/1rKxy2mMxzRfj7xLUhGPga?si=UsBYJ01USJy92PnVKFDQBA" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Meri har manmaani bas tum tak, baatein ye bachkaani bas tum tak, meri nazar deewani bas tum tak</div>
+    </div>
+
+    <div class="song">
+      <h3>15. Tu Chahiye — Pritam</h3>
+      <a href="https://open.spotify.com/track/3aaiAWCet6sbfOfLSn3g7i?si=ZQufjbFFSka3s0fXNl4fWQ" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Seene me agar tu dard hai, naa koi dawaa chahiye</div>
+    </div>
+
+    <div class="song">
+      <h3>16. Kalank — Pritam</h3>
+      <a href="https://open.spotify.com/track/7G5wpuR61ABrT7R1snos7C?si=14zSIU1HRdK5hE0lTTrCrw" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Mai Tera, mai tera, mai tera, mai tera, mai tera</div>
+    </div>
+
+    <div class="song">
+      <h3>17. Itna Na Mujhse Tu Pyaar Badha — Lata Mangeshkar</h3>
+      <a href="https://open.spotify.com/track/3vLFA2nTU6usnRbYrmVo6f?si=O1a8KbU0QbOrRKUmbw3lmg" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Isliye tujhse mai pyaar karu, ke tu ek baadal awaara, janam janam se hu sath tere hai naam mera jal ki dhaaraa</div>
+    </div>
+
+    <div class="song">
+      <h3>18. Nachdi Phira — Amit Trivedi</h3>
+      <a href="https://open.spotify.com/track/1FDzmtZupvFBYxU9McPlYU?si=eF4yaQOATsS3pZGO8sNnPQ" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Tere nagariya jaaungi mai, teri najariya vaarungi mai</div>
+    </div>
+
+    <div class="song">
+      <h3>19. Phir Le Aaya Dil — Rekha Bharadwaj</h3>
+      <a href="https://open.spotify.com/track/2OvldWM8rVnp7QCn9eCrr1?si=fju4YHNPSlatGz7m10OJ3A" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Raas na aaya rehna dur kya kijiye, hogai thi jo humse bhool kya kijiye</div>
+    </div>
+
+    <div class="song">
+      <h3>20. Dekha Hi Nahi — Osho Jain</h3>
+      <a href="https://open.spotify.com/track/5zK7gzWMZlT4TUf2iN2Wjw?si=qHeflCxbS76QKbio5NmZnA" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Teri aakho se sachha kuch dekha hee nahi, kitne phool dekhe Maine tere jaisa koi, mehka hee nahi</div>
+    </div>
+
+    <div class="song">
+      <h3>21. Dil Na Jaaneya — Arijit Singh</h3>
+      <a href="https://open.spotify.com/track/41v8xHlKWch7OMqL6215cu?si=jaK25OP4R4mHMEtvO4sxdA" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Gallan teri mitthiyaan mai saari raat sunda jaau, Nazar na lag jaye pyaar sare jag se chupaau</div>
+    </div>
+
+    <div class="song">
+      <h3>22. Tu Te Main — But Singh</h3>
+      <a href="https://open.spotify.com/track/2mNeQak22bVlqfeWb7ddqw?si=Rw12OxGBQy-gPpXLQ1IQjA" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Milde jado'aan tu te main, ambar neeyoke sanu vekhde</div>
+    </div>
+
+    <div class="song">
+      <h3>23. Kinna Sona — Sunil Kamath</h3>
+      <a href="https://open.spotify.com/track/2gXZp1zDDA5bnPsLwrSMRj?si=FvU-YA9nRFeZjxVtH5AqYQ" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Har duaaon me tujhko hee maangu sada, rab se hai har ghadi bas yahi iltija, tu meri zindagi me hamesha rahe</div>
+    </div>
+
+    <div class="song">
+      <h3>24. Jab Koi Baat Bigad Jaaye — Kumar Sanu</h3>
+      <a href="https://open.spotify.com/track/3xmOPoqoc77SlEIcmhoQK6?si=NGdNKid2TZi8N1oopWsrsg" target="_blank">Listen on Spotify 🎵</a>
+      <div class="lyric-box">Jab koi baat bigad jaaye, jab koi mushkil pad jaaye, tum Dena saath mera, o humnavaa</div>
+    </div>
+
+  <div class="song">
+  <h3>25. Aaja Piya Tohe Pyaar Doon — Lata Mangeshkar</h3>
+  <a href="https://open.spotify.com/track/2njC2umOngBCOj14iHR8K8?si=C1wq249LRc6nZXBbnaECug" target="_blank">Listen on Spotify 🎵</a>
+  <div class="lyric-box">Kisliye tu itna udaas, sukhe sukhe hont akhiyo me pyaas, kisliye hoo kisliye, hoo oo aaja piya tohe pyaar doon</div>
+</div>
+  <h3>26. Ham Tere Pyaar Me — Lata Mangeshkar</h3>
+  <a href="https://open.spotify.com/track/2rHxwYzdn66nDMmDmmio6W?si=7dk3wpjbTYCifbJXmZ2ACA" target="_blank">Listen on Spotify 🎵</a>
+  <div class="lyric-box">Ham tere pyaar me saara aalam kho baithe hain, kho baithe</div>
+</div>
+<div class="next-btn-wrap">
+  <button class="next-btn" onclick="location.href='year.html'">
+    this year with you ✨
+  </button>
+</div>

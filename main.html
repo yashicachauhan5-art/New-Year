@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Starry Night</title>
+
+  <!-- Aesthetic font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="main-body">
+  <!-- STARRY NIGHT BACKGROUND -->
+  <div class="stars"></div>
+
+  <!-- BIRTHMOON BEHIND TEXT -->
+  <div class="center-box">
+    <div class="birthmoon-wrapper">
+      <img src="birthmoon.png" alt="birthmoon" class="birthmoon">
+      <h1>Happiest New Year<br>my love</h1>
+    </div>
+
+    <p class="soft-line">Do you want to enter our tiny universe I made just for you?</p>
+
+    <!-- YES / NO BUTTONS -->
+    <div class="button-group">
+     <a href="miracle.html">
+  <button id="yesBtn">YES</button>
+</a>
+      <button class="no-btn" onclick="goNo()">No</button>
+    </div>
+  </div>
+
+  <!-- SECRET STARS (optional, keep as before) -->
+  <div class="secret-stars">
+    <span class="star" data-msg="You found this because you pay attention and that's why I love you the most"></span>
+    <span class="star" data-msg="Your eyes are the most sacred thing I've ever seen"></span>
+    <span class="star" data-msg="The shortest poem I know is your name"></span>
+    <span class="star" data-msg="I'll always win the I love you more battle"></span>
+    <span class="star" data-msg="You're my calm even if the whole world is falling apart"></span>
+    <span class="star" data-msg="Hey hot stuff you're stuck with me forever"></span>
+    <span class="star" data-msg="You win a kiss for opening this"></span>
+  </div>
+
+  <!-- POPUP FOR STAR MESSAGES -->
+  <div id="popup" class="popup hidden">
+    <div class="popup-box">
+      <p id="popupText"></p>
+      <button onclick="closePopup()">close ✨</button>
+    </div>
+  </div>
+
+  <!-- KITTIES CHAOS FOR NO BUTTON -->
+  <div id="kitty-popup" class="popup hidden">
+    <div class="popup-box">
+      <img src="kitty-knife.png" alt="kitty" class="kitty-img">
+      <p>How dare you go back and say yes 😼🔪</p>
+      <button onclick="closeKitty()">Back to home</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>This Year With You</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Homemade+Apple&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #0b1d3a, #020617);
+      font-family: 'Playfair Display', serif;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* Floating stars */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(2px 2px at 20% 30%, white, transparent),
+        radial-gradient(2px 2px at 80% 20%, white, transparent),
+        radial-gradient(1.5px 1.5px at 50% 70%, white, transparent),
+        radial-gradient(1.5px 1.5px at 70% 60%, white, transparent);
+      animation: twinkle 4s infinite alternate;
+      z-index: -1;
+    }
+
+    @keyframes twinkle {
+      from { opacity: 0.6; }
+      to { opacity: 1; }
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 42px;
+      margin-bottom: 40px;
+    }
+
+    /* Beige glowing message box */
+    .year-box {
+      background: #f5e6d3;
+      color: #2c1e12;
+      padding: 35px;
+      border-radius: 30px;
+      line-height: 1.7;
+      font-size: 17px;
+      box-shadow:
+        0 0 25px rgba(245, 230, 211, 0.7),
+        0 0 50px rgba(245, 230, 211, 0.4);
+      animation: glow 3s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { box-shadow: 0 0 25px rgba(245,230,211,0.6); }
+      to { box-shadow: 0 0 45px rgba(245,230,211,0.9); }
+    }
+
+    .year-box p {
+      margin-bottom: 20px;
+    }
+
+    .signature {
+      text-align: right;
+      font-family: 'Homemade Apple', cursive;
+      font-size: 18px;
+      margin-top: 20px;
+    }
+
+    /* Section title */
+    .moments-title {
+      text-align: center;
+      font-family: 'Homemade Apple', cursive;
+      font-size: 26px;
+      margin: 70px 0 40px;
+    }
+
+    /* Screenshots grid */
+    .screenshots {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 20px;
+    }
+
+    .screenshots img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow:
+        0 0 20px rgba(255, 255, 255, 0.6),
+        0 0 35px rgba(255, 182, 193, 0.5);
+      transition: transform 0.3s ease;
+    }
+
+    .screenshots img:hover {
+      transform: scale(1.05);
+    }
+    /* 💖 New Year Wish Button */
+
+.wish-btn-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 70px 0 40px;
+}
+
+.wish-btn {
+  padding: 16px 38px;
+  font-size: 22px;
+  font-family: 'Homemade Apple', cursive;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+
+  color: #3b2430;
+  background: linear-gradient(135deg, #ffe4ec, #fff7cf);
+
+  box-shadow:
+    0 0 25px rgba(255, 228, 236, 0.9),
+    0 0 50px rgba(255, 247, 207, 0.7);
+
+  animation: wishFloat 3s ease-in-out infinite;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.wish-btn:hover {
+  transform: scale(1.1);
+  box-shadow:
+    0 0 35px rgba(255, 228, 236, 1),
+    0 0 70px rgba(255, 247, 207, 0.9);
+}
+
+@keyframes wishFloat {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+  100% { transform: translateY(0); }
+}
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>This Year With You ✨</h1>
+
+    <div class="year-box">
+      <p>
+        So when this year began we had to face a lot of things and both of us went through so many ups and downs and no matter how many fights we had we still cared about each other even while we were not talking a part of you was always with me and it will always stay.
+      </p>
+
+      <p>
+        The changes I made in myself, the way I grew was shocking because I was a dumbass who couldn't even lift her eyes, taking stand for myself was a very long way to go. But then there was you. I don't know how I got this lucky that God sent you in my life — it's something I cannot describe in words, something very surreal.
+      </p>
+
+      <p>
+        I lost so many people I called my "friends" this year but tbh they don't matter. All that matters for me is US. Even when I felt like everything is over now, it never got over and actually it never can because you complete me.
+      </p>
+
+      <p>
+        I'm incomplete without you and I don't know what fate has for us but I do know that whatever it will be, it will be the best. Those 6 months I spent without talking to you were honestly the hardest part. I missed you so much each and every day.
+      </p>
+
+      <p>
+        I don't know what you see in me but I hope whatever it is you never stop seeing it because I can't bear the curse of losing you at any cost. And among all this chaos we didn't even notice when a year passed.
+      </p>
+
+      <p>
+        Happy 1st anniversary my love. I'm so sorry for whatever I did in the past even though it does not matter anymore. All that matters is NOW.
+      </p>
+
+      <p>
+        Your eyes. YOUR EYES. If anyone asked what my favorite color was I would scream the color of your eyes. The shortest poem I know is your name and the longest are your eyes.
+      </p>
+
+      <p>
+        And at last I would say that I'm deeply and madly in love with you and I'm going to cling to you forever and you don't have any options.
+      </p>
+
+      <p>
+        HAPPIEST NEW YEAR BABU 🎀⭐<br>
+        I LOVE YOU THE MOST 🧸💕
+      </p>
+
+      <div class="signature">
+        – apki kucci kuu 💕🧸
+      </div>
+    </div>
+
+    <div class="moments-title">
+      here are some cutuu moments where I felt the most special 💫
+    </div>
+
+    <div class="screenshots">
+      <img src="chat1.jpg">
+      <img src="chat2.jpg">
+      <img src="chat3.jpg">
+      <img src="chat4.jpg">
+      <img src="chat5.jpg">
+      <img src="chat6.jpg">
+      <img src="chat7.jpg">
+      <img src="chat8.jpg">
+      <img src="chat9.jpg">
+      <img src="chat10.jpg">
+    </div>
+
+  </div>
+  <div class="wish-btn-wrap">
+  <button class="wish-btn" onclick="location.href='wish.html'">
+    my new year wish for us ✨
+  </button>
+</div>
+
+</body>
+</html>

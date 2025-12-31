@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My New Year Wish 💫</title>
+
+<!-- Handwriting Font -->
+<link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1b1f3b, #090a1a);
+  color: white;
+  font-family: 'Homemade Apple', cursive;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+/* ✨ Starry Overlay */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    radial-gradient(1px 1px at 10% 20%, white, transparent),
+    radial-gradient(1px 1px at 80% 30%, white, transparent),
+    radial-gradient(1px 1px at 50% 70%, white, transparent),
+    radial-gradient(1px 1px at 30% 90%, white, transparent);
+  opacity: 0.5;
+  z-index: -1;
+}
+
+/* 🌙 Title */
+h1 {
+  margin-top: 40px;
+  font-size: 32px;
+  text-align: center;
+  color: #fff6d6;
+  text-shadow: 0 0 12px #fff2c6, 0 0 25px #ffe9a8;
+  animation: glow 2.5s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 12px #fff2c6; }
+  to { text-shadow: 0 0 28px #ffe9a8; }
+}
+
+/* 💌 Letter Button */
+.letter-btn {
+  font-size: 90px;
+  cursor: pointer;
+  margin-top: 60px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* 📜 Paper */
+.paper {
+  display: none;
+  margin-top: 50px;
+  background: #f8f1e7;
+  color: #3b2b2b;
+  width: 88%;
+  max-width: 720px;
+  padding: 40px 35px;
+  border-radius: 14px;
+  box-shadow:
+    0 0 30px rgba(255, 245, 220, 0.85),
+    inset 0 0 12px rgba(0,0,0,0.1);
+  animation: openPaper 0.9s ease forwards;
+}
+
+@keyframes openPaper {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.paper p {
+  font-size: 18px;
+  line-height: 2;
+  white-space: pre-wrap;
+}
+
+/* ✨ Divider */
+.divider {
+  text-align: center;
+  margin: 25px 0;
+  color: #c89b5c;
+  font-size: 20px;
+}
+
+/* 🧿 Mahadev Blessing Glow */
+.blessing {
+  text-shadow: 0 0 12px rgba(255, 220, 150, 0.8);
+}
+
+/* 🎬 End Journey Button */
+.end-wrap {
+  margin: 60px 0 50px;
+}
+
+.end-btn {
+  padding: 14px 36px;
+  font-size: 18px;
+  border-radius: 40px;
+  border: none;
+  cursor: pointer;
+  font-family: 'Homemade Apple', cursive;
+  background: linear-gradient(135deg, #cdb4ff, #ffc8dd);
+  color: #2d1a3a;
+  box-shadow: 0 0 30px rgba(205, 180, 255, 0.9);
+  transition: transform 0.35s ease;
+}
+
+.end-btn:hover {
+  transform: scale(1.12);
+}
+</style>
+</head>
+
+<body>
+
+<h1>my new year wish for us ✨</h1>
+
+<div class="letter-btn" onclick="openLetter()">💌</div>
+
+<div class="paper" id="paper">
+<p>
+Hey babe,
+
+No matter what happened in the past, the only thing I wish for the upcoming year is that we grow better together.
+I hope both of us become successful and that God blesses us.
+I hope we stay together till we turn old and grey.
+I hope we never give up on each other and stay together forever.
+
+I love you the most and I always will.
+I will laugh beside you in your happiness
+and be there to hug you and hold you in your sorrow.
+No matter the time or the situation,
+I will always stand by you
+and no one can ever turn me against you.
+
+As this year ends and another begins,
+I hope all the negativity stays behind
+and our life is filled with joy.
+
+<span class="blessing">May Mahadev always stay with us.</span>
+And I LOVE YOU MY DEAR MUNCHKIN 🧸💕❄
+
+<div class="divider">✦ ✦ ✦</div>
+
+love,  
+kucci kuu 🐾💋
+</p>
+</div>
+
+<div class="end-wrap">
+  <button class="end-btn" onclick="window.location.href='grandfinale.html'">
+    end the journey 🌙
+  </button>
+</div>
+
+<script>
+function openLetter() {
+  document.querySelector('.letter-btn').style.display = 'none';
+  document.getElementById('paper').style.display = 'block';
+}
+</script>
+
+</body>
+</html>
